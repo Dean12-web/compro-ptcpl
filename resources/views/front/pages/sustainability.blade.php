@@ -11,9 +11,12 @@
             <div
                 class="relative min-h-[520px] flex flex-col items-start justify-end p-8 md:p-16 rounded-xl overflow-hidden bg-slate-900">
                 <div class="absolute inset-0 opacity-60">
+                    @php
+                        $sustainabilityHeroImg = $sustainability_hero?->items()->where('field_key', 'hero_image')->first()?->field_value;
+                    @endphp
                     <img alt="Lush green forest aerial view" class="w-full h-full object-cover"
                         data-alt="Lush green forest canopy from aerial perspective"
-                        src="{{ $sustainability_hero->items()->where('field_key', 'hero_image')->first()->field_value ?? asset('images/sustainability.png') }}" />
+                        src="{{ $sustainabilityHeroImg ? asset('storage/' . $sustainabilityHeroImg) : asset('images/sustainability.png') }}" />
                 </div>
                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
                 <div class="relative z-10 max-w-5xl space-y-6">

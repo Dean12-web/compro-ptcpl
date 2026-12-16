@@ -77,7 +77,6 @@
                         <p class="text-slate-500 text-sm font-bold uppercase tracking-wider mb-1">
                             {{ $home_highlight->items->firstWhere('field_key', 'item_2_title')?->field_value }}
                         </p>
-                        </p>
                         <p class="text-slate-900 text-3xl font-black">
                             {{ $home_highlight->items->firstWhere('field_key', 'item_2_value')?->field_value }}
                         </p>
@@ -245,9 +244,7 @@
                             <textarea
                                 name="message"
                                 class="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary text-slate-900"
-                                placeholder="{{ __('general.placeholder_message') }}" rows="4">
-                                {{ old('message') }}
-                            </textarea>
+                                placeholder="{{ __('general.placeholder_message') }}" rows="4">{{ old('message') }}</textarea>
                             @error('message')
                                 <span class="text-xs text-red-600">
                                     {{ $message }}

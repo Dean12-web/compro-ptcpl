@@ -2,13 +2,13 @@
     return [
         'home' => [
             'title' => 'Cendana Paper Egg Tray | Produsen & Eksportir Egg Tray Indonesia',
-            'description' => 'Cendana paper egg tray adalah produsen egg tray ramah lingkungan dari Indonesia yang melayani pasar ekspor dengan standar kualitas international.',
+            'description' => 'Cendana Paper Egg Tray adalah produsen egg tray ramah lingkungan dari Indonesia yang melayani pasar ekspor dengan standar kualitas internasional.',
             'keywords' => 'produsen egg tray indonesia, eksportir egg tray, kemasan pulp ramah lingkungan'
         ],
 
         'about' => [
             'title' => 'Tentang Cendana Paper Egg Tray | Produsen Egg Tray Berkelanjutan',
-            'description' => 'Kenali Cendana paper egg tray sebagai produsen egg tray terpecaya dengan komitmen terhadap produksi berkelanjutan.',
+            'description' => 'Kenali Cendana Paper Egg Tray sebagai produsen egg tray terpercaya dengan komitmen terhadap produksi berkelanjutan.',
             'keywords' => 'perusahaan egg tray indonesia, tentang pt cpl'
         ],
 
@@ -43,15 +43,15 @@
         ],
 
         'contact' => [
-            'title' => 'Kontak Cendana Paper Egg Tray, | Permintaan Penawaran',
+            'title' => 'Kontak Cendana Paper Egg Tray | Permintaan Penawaran',
             'description' => 'Hubungi Cendana paper egg tray untuk informasi produk, spesifikasi, harga, dan kerja sama ekspor.',
             'keywords' => 'kontak produsen egg tray, permintaan penawaran egg tray'
         ],
 
         'testimonials' => [
-        'title' => 'Testimoni egg tray Cendana | Permintaan Ekspor egg tray',
-        'description' => 'Testimoni egg tray Cendana untuk permintaan ekspor, spesifikasi produk, harga, dan peluang kemitraan',
-        'keywords' => 'hubungi pemasok egg tray Indonesia, permintaan ekspor egg tray'
+        'title' => 'Testimoni | Cendana Paper Egg Tray',
+        'description' => 'Baca testimoni mitra dan pelanggan global Cendana Paper Egg Tray terkait kualitas produk, pengiriman ekspor, dan peluang kemitraan.',
+        'keywords' => 'testimoni supplier egg tray indonesia, ulasan ekspor egg tray'
     ]
 
     ]

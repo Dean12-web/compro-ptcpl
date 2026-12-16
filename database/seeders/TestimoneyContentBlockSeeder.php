@@ -31,7 +31,7 @@ class TestimoneyContentBlockSeeder extends Seeder
             ]);
 
             $this->createItems($hero->id,[
-                ['badge','Badge','text', $locale === 'id' ? 'Testimony' : 'Testimoni'],
+                ['badge','Badge','text', $locale === 'id' ? 'Testimoni' : 'Testimony'],
                 ['title', 'Title', 'text', $locale === 'id' ? 'Kemitraan dan Kepercayaan Global' : 'Global Partnerships & Trust'],
                 ['description', 'Description', 'textarea', $locale === 'id' ? 'Sebagai PT CPL, kami menjembatani kesenjangan antara inovasi industri dan logistik unggas global. Komitmen kami terhadap solusi baki telur yang direkayasa dengan presisi telah membuat kami mendapatkan kepercayaan dari produsen unggas tingkat atas di enam benua.': 'As PT CPL, we bridge the gap between industrial innovation and global poultry logistics. Our commitment to precision-engineered egg tray solutions has earned us the trust of tier-1 poultry producers across six continents.'],
                 ['hero_image',  'Hero Image','image']

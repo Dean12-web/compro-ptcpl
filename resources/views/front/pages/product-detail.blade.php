@@ -15,7 +15,7 @@
 
     <div class="flex-1 max-w-7xl mx-auto w-full px-4 md:px-20 py-8">
         <nav class="flex items-center gap-2 text-sm text-slate-500 mb-8">
-            <a class="hover:text-primary transition-colors" href="{{ route('products',app()->getLocale()) }}">Products</a>
+            <a class="hover:text-primary transition-colors" href="{{ route('products',app()->getLocale()) }}">{{ __('general.products') }}</a>
             <span class="material-symbols-outlined text-xs">chevron_right</span>
             <span class="text-slate-900 font-semibold">{{ $product->name }}</span>
         </nav>

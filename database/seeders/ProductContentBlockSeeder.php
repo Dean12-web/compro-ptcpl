@@ -27,9 +27,9 @@ class ProductContentBlockSeeder extends Seeder
             ]);
 
             $this->createItems($hero->id,[
-                ['badge','Badge','text',$locale === 'id' ? 'Produk' : 'Products'],
-                ['title','Title','text',$locale === 'id' ? 'Judul Produk' : 'Product Title'],
-                ['description','Description','textarea',$locale === 'id' ? 'Deskripsi Produk' : 'Product Description'],
+                ['badge','Badge','text',$locale === 'id' ? 'KEMASAN INDUSTRI' : 'INDUSTRIAL PACKAGING'],
+                ['title','Title','text',$locale === 'id' ? 'Solusi Kemasan Egg Tray' : 'Egg Tray Solutions'],
+                ['description','Description','textarea',$locale === 'id' ? 'Rak telur berbahan pulp daur ulang yang kokoh dan ramah lingkungan untuk kebutuhan distribusi lokal, ritel modern, hingga ekspor internasional.' : 'High-durability, eco-conscious trays designed for global logistics and retail display. Engineering the future of safe egg transportation.'],
             ]);
 
         }

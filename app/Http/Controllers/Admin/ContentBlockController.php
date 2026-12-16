@@ -202,22 +202,32 @@ class ContentBlockController extends Controller
 
             if(!$contentItem) continue;
 
+            if($contentItem->field_type === 'image'){
+                if($request->hasFile("items.$index.field_value")){
+                    if($contentItem->field_value){
+                        $oldPath = preg_replace('#^/?storage/#', '', $contentItem->field_value);
+                        Storage::disk('public')->delete($oldPath);
+                    }
+                    $file = $request->file("items.$index.field_value");
+
+                    $path = $file->store('content-blocks','public');
+
+                    $contentItem->update([
+                        'field_value' => $path
+                    ]);
+                } elseif ($contentItem->field_value && preg_match('#^/?storage/#', $contentItem->field_value)) {
+                    $contentItem->update([
+                        'field_value' => preg_replace('#^/?storage/#', '', $contentItem->field_value)
+                    ]);
+                }
+
+                continue;
+            }
+
             $value = $item['field_value'] ?? null;
 
             if($value === 'null' || $value === ''){
                 $value = null;
-            }
-
-            if($contentItem->field_type === 'image' && $request->hasFile("items.$index.field_value")){
-
-                if($contentItem->field_value){
-                    Storage::disk('public')->delete($contentItem->field_value);
-                }
-                $file = $request->file("items.$index.field_value");
-
-                $path = $file->store('content-blocks','public');
-
-                $value = $path;
             }
 
             $contentItem->update([

@@ -25,9 +25,14 @@ class ProductDetailConteneBlockSeeder extends Seeder
                 'is_active' => true,
             ]);
 
+            $featureLabels = [
+                'en' => ['ECO-FRIENDLY', 'STACKABLE', 'DURABLE'],
+                'id' => ['RAMAH LINGKUNGAN', 'MUDAH DITUMPUK', 'KOKOH & TAHAN LAMA'],
+            ];
+
             for ($i = 1; $i <= 3; $i++) {
                 $this->createItem($features->id, [
-                    ["feature_{$i}_label", "Feature {$i} Label", 'text', $locale === 'id' ? "Fitur {$i}" : "Feature {$i}"],
+                    ["feature_{$i}_label", "Feature {$i} Label", 'text', $featureLabels[$locale][$i - 1]],
                 ]);
             }
 
@@ -41,12 +46,28 @@ class ProductDetailConteneBlockSeeder extends Seeder
             ]);
             $this->createItem($why->id, [
                 ['section_title', 'Section Title', 'text', $locale === 'id' ? 'Mengapa Memilih Kami' : 'Why Choose Us'],
-                ['section_description', 'Section Description', 'textarea', $locale === 'id' ? 'Deskripsi Bagian' : 'Section Description'],
+                ['section_description', 'Section Description', 'textarea', $locale === 'id' ? 'Setiap egg tray PT CPL dirancang untuk memberikan perlindungan maksimal terhadap telur, efisiensi penumpukan, dan mendukung target keberlanjutan bisnis Anda.' : 'Every PT CPL egg tray is engineered to maximize egg protection, optimize stacking efficiency, and support your sustainability targets.'],
             ]);
+
+            $whyItems = [
+                'en' => [
+                    ['100% Recycled & Biodegradable', 'Crafted from post-consumer recycled paper fibers that decompose naturally without harming the environment.'],
+                    ['Superior Shock Absorption', 'Contoured cell geometry cushions eggs against vibration and impact during long-haul road and sea transport.'],
+                    ['Precision Molded Fit', 'Consistent thickness and cell dimensions ensure compatibility with automated grading and packing lines.'],
+                    ['Space-Saving Stackability', 'Nested design optimizes pallet density and container loading capacity to lower your logistics cost per unit.'],
+                ],
+                'id' => [
+                    ['100% Daur Ulang & Terurai Alami', 'Diproduksi dari serat kertas daur ulang pilihan yang aman, higienis, dan dapat terurai secara alami.'],
+                    ['Daya Redam Benturan Optimal', 'Struktur sel yang presisi meredam getaran dan benturan selama distribusi jarak jauh via darat maupun laut.'],
+                    ['Presisi Cetakan Konsisten', 'Ketebalan dan ukuran rongga seragam sehingga kompatibel dengan mesin sortir dan pengemasan otomatis.'],
+                    ['Hemat Ruang Penyimpanan', 'Desain bertumpuk (nestable) memaksimalkan kapasitas palet dan kontainer guna menekan biaya logistik.'],
+                ],
+            ];
+
             for ($i = 1; $i <= 4; $i++) {
                 $this->createItem($why->id, [
-                    ["why_{$i}_content_title", "Why {$i} Content Title", 'text', $locale === 'id' ? "Mengapa {$i}" : "Why {$i}"],
-                    ["why_{$i}_content_description", "Why {$i} Content Description", 'textarea', $locale === 'id' ? "Deskripsi Konten {$i}" : "Why {$i} Content Description"],
+                    ["why_{$i}_content_title", "Why {$i} Content Title", 'text', $whyItems[$locale][$i - 1][0]],
+                    ["why_{$i}_content_description", "Why {$i} Content Description", 'textarea', $whyItems[$locale][$i - 1][1]],
                 ]);
             }
         }

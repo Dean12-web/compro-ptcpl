@@ -59,7 +59,7 @@
                                     name="company"
                                     value="{{ old('company') }}"
                                     class="rounded-lg border-primary/10 bg-background-light/50 p-3 focus:border-primary focus:ring-primary"
-                                    placeholder="Perusahaan anda" type="text" />
+                                    placeholder="{{ __('general.placeholder_company') }}" type="text" />
                                 @error('company')
                                     <span class="text-xs text-red-600">{{ $message }}</span>
                                 @enderror
@@ -153,13 +153,17 @@
                         </div>
                     </div>
 
+                    @php
+                        $mapImage = $contact_information?->items->firstWhere('field_key', 'map_image')?->field_value;
+                        $mapImageUrl = $mapImage ? asset('storage/' . $mapImage) : asset('images/cpl-location.png');
+                    @endphp
                     <div
                         class="h-64 rounded-2xl overflow-hidden shadow-inner bg-slate-200 relative group border border-primary/10">
-                        <a href="{{ $contact_detail->google_maps }}" target="_blank">
+                        <a href="{{ $contact_detail->google_maps }}" target="_blank" rel="noreferrer noopener">
                             <div class="absolute inset-0 bg-cover bg-center grayscale group-hover:grayscale-0 transition-all duration-500"
-                                data-alt="Map showing Jakarta city center location"
+                                data-alt="Map showing PT Cendana Putera Lestari factory location"
                                 data-location="Sumatera Utara, Indonesia"
-                                style="background-image: url('{{ asset('storage/' . $contact_information->items->firstWhere('field_key', 'map_image')?->field_value) }}')">
+                                style="background-image: url('{{ $mapImageUrl }}')">
                             </div>
                         </a>
                     </div>

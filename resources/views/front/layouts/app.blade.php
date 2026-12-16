@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en">
+<html class="light" lang="{{ app()->getLocale() }}">
 
 <head>
     @include('front.layouts.seo')

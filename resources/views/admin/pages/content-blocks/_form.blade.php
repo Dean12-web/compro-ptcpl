@@ -1,6 +1,7 @@
 <x-admin.modal name="add-web-section" title="Konten Web">
     <form id="websiteContentForm" enctype="multipart/form-data" x-data="websiteContentForm()"
-        @submit.prevent="submitForm">
+        @submit.prevent="submitForm"
+        @close-modal.window="if ($event.detail === 'add-web-section') resetForm()">
         @csrf
         <x-slot name="icon">
             <span class="material-symbols-outlined">add_box</span>
@@ -90,7 +91,7 @@
                 Block Fields
             </h2>
 
-            <template x-for="(field, index) in fields" :key="index">
+            <template x-for="(field, index) in fields" :key="field._uid ?? index">
 
                 <div class="border border-primary/10 rounded-xl p-4 space-y-3 mt-4 col-span-full">
 
@@ -160,7 +161,7 @@
                                 <input type="file" accept="image/*" @change="handleImage($event,index)"
                                     class="w-full text-sm">
 
-                                <img x-show="field.field_value" :src="field.field_value" class="w-32 rounded-lg border">
+                                <img x-show="field.preview_url" :src="field.preview_url" class="w-32 rounded-lg border">
 
                             </div>
                         </template>
@@ -258,7 +259,9 @@
                     field_label: '',
                     field_type: 'text',
                     field_value: '',
-                    field_file: ''
+                    field_file: null,
+                    preview_url: '',
+                    _uid: 'init-0'
                 }
             ],
             async submitForm(event) {
@@ -282,14 +285,12 @@
                 if (this.mode === 'edit') {
                     this.fields.forEach((field, index) => {
                         formData.append(`items[${index}][field_key]`, field.field_key)
-                        if (field.field_type === 'image' && field.field_file) {
-
-                            formData.append(`items[${index}][field_value]`, field.field_file)
-
+                        if (field.field_type === 'image') {
+                            if (field.field_file) {
+                                formData.append(`items[${index}][field_value]`, field.field_file)
+                            }
                         } else {
-
                             formData.append(`items[${index}][field_value]`, field.field_value ?? '')
-
                         }
                     })
 
@@ -347,7 +348,7 @@
                 const reader = new FileReader()
 
                 reader.onload = e => {
-                    this.fields[index].field_value = e.target.result
+                    this.fields[index].preview_url = e.target.result
                 }
 
                 reader.readAsDataURL(file)
@@ -367,13 +368,19 @@
                 this.block_type = data.block_type
                 this.active = data.is_active
 
-                this.fields = data.items.map(item => {
-
+                this.fields = data.items.map((item, idx) => {
+                    let preview_url = ''
                     if (item.field_type === 'image' && item.field_value) {
-                        item.field_value = `/storage/${item.field_value}`
+                        const cleanPath = String(item.field_value).replace(/^\/?storage\//, '')
+                        preview_url = `/storage/${cleanPath}`
                     }
 
-                    return item
+                    return {
+                        ...item,
+                        field_file: null,
+                        preview_url,
+                        _uid: `${id}-${item.field_key}-${idx}-${Date.now()}`
+                    }
                 })
 
                 this.$nextTick(() => {
@@ -385,6 +392,7 @@
 
             resetForm() {
                 this.mode = 'create'
+                this.id = ''
 
                 this.key = ''
                 this.active = true
@@ -396,7 +404,10 @@
                         field_key: '',
                         field_label: '',
                         field_type: 'text',
-                        field_value: ''
+                        field_value: '',
+                        field_file: null,
+                        preview_url: '',
+                        _uid: `create-0-${Date.now()}`
                     }
                 ]
 
@@ -416,7 +427,10 @@
                                 field_key: '',
                                 field_label: '',
                                 field_type: 'text',
-                                field_value: ''
+                                field_value: '',
+                                field_file: null,
+                                preview_url: '',
+                                _uid: `single-0-${Date.now()}`
                             }
                         ]
                     }
@@ -431,7 +445,10 @@
                     field_key: '',
                     field_label: '',
                     field_type: 'text',
-                    field_value: ''
+                    field_value: '',
+                    field_file: null,
+                    preview_url: '',
+                    _uid: `create-${this.fields.length}-${Date.now()}`
                 })
 
             },

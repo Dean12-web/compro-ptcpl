@@ -3,7 +3,7 @@
     @foreach ($products as $product)
         @php
             $image = $product->primaryImage?->image_path;
-            $fallback = 'https://lh3.googleusercontent.com/aida-public/xxx';
+            $fallback = asset('images/egg_tray_default.png');
         @endphp
 
         <div

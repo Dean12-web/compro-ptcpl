@@ -32,7 +32,7 @@
                         <span class="material-symbols-outlined text-primary text-3xl">public</span>
                         <h3 class="text-lg font-bold text-slate-700">{{ $export_stats->items->where('field_key', 'stat_1_title')->first()->field_value ?? '' }}</h3>
                     </div>
-                    <p class="text-4xl font-black text-slate-900">{{ $export_stats->items->where('field_key', 'stat_1_value')->first()->field_value ?? '' }}+</p>
+                    <p class="text-4xl font-black text-slate-900">{{ $export_stats->items->where('field_key', 'stat_1_value')->first()->field_value ?? '' }}</p>
                     <p class="text-sm text-slate-500 mt-1">{{ $export_stats->items->where('field_key', 'stat_1_description')->first()->field_value ?? '' }}</p>
                 </div>
                 <div
@@ -41,17 +41,17 @@
                         <span class="material-symbols-outlined text-accent text-3xl">inventory_2</span>
                         <h3 class="text-lg font-bold text-slate-700">{{ $export_stats->items->where('field_key', 'stat_2_title')->first()->field_value ?? '' }}</h3>
                     </div>
-                    <p class="text-4xl font-black text-slate-900">{{ $export_stats->items->where('field_key', 'stat_2_value')->first()->field_value ?? '' }}+</p>
+                    <p class="text-4xl font-black text-slate-900">{{ $export_stats->items->where('field_key', 'stat_2_value')->first()->field_value ?? '' }}</p>
                     <p class="text-sm text-slate-500 mt-1">{{ $export_stats->items->where('field_key', 'stat_2_description')->first()->field_value ?? '' }}</p>
                 </div>
                 <div
                     class="bg-surface-light p-6 rounded-xl shadow-lg border-l-4 border-primary-light flex flex-col justify-between h-full">
                     <div class="flex items-center gap-3 mb-2">
-                        <span class="material-symbols-outlined text-primary-light text-3xl">handshake</span>
-                        <h3 class="text-lg font-bold text-slate-700">{{ $export_stats->items->where('field_key', 'stat_3_title')->first()->field_value ?? 'Partner Reliability' }}</h3>
+                        <span class="material-symbols-outlined text-primary-light text-3xl">schedule</span>
+                        <h3 class="text-lg font-bold text-slate-700">{{ $export_stats->items->where('field_key', 'stat_3_title')->first()->field_value ?? 'Average Transit Time' }}</h3>
                     </div>
-                    <p class="text-4xl font-black text-slate-900">{{ $export_stats->items->where('field_key', 'stat_3_value')->first()->field_value ?? '99,8%' }}</p>
-                    <p class="text-sm text-slate-500 mt-1">{{ $export_stats->items->where('field_key', 'stat_3_description')->first()->field_value ?? 'On-time delivery rate' }}</p>
+                    <p class="text-4xl font-black text-slate-900">{{ $export_stats->items->where('field_key', 'stat_3_value')->first()->field_value ?? '7-14 Days' }}</p>
+                    <p class="text-sm text-slate-500 mt-1">{{ $export_stats->items->where('field_key', 'stat_3_description')->first()->field_value ?? 'Average transit time' }}</p>
                 </div>
             </div>
         </section>
@@ -99,7 +99,7 @@
                 <div class="text-center mb-12">
                     <h2 class="text-3xl font-bold text-slate-900 mb-4">{{ __('general.export_shipping_title') }}
                     </h2>
-                    <p class="text-slate-600 max-w-2xl mx-auto">{{ __('general.export_shipping_subtitle') ?? $shipping->items->where('field_key', 'shipping_subtitle')->first()->field_value  }}</p>
+                    <p class="text-slate-600 max-w-2xl mx-auto">{{ $export_shipping?->items->where('field_key', 'shipping_subtitle')->first()?->field_value ?: __('general.export_shipping_subtitle') }}</p>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                     <div

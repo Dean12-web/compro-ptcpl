@@ -10,6 +10,8 @@ return  [
     'contact' => 'Contact',
     'testimonials' => 'Testimonials',
     'testimony_cta' => 'Partner With Us',
+    'testimony_empty' => 'We are still gathering stories from our partners. Check back soon.',
+    'testimony_partners_title' => 'Trusted by Global & Domestic Partners',
     'all_materials' => 'All Materials',
     'all_capacity' => 'All Capacity',
     'eggs' => 'Eggs',
@@ -69,6 +71,12 @@ return  [
     'about_quality' => 'Uncompromising Quality',
     'about_sustainability' => 'Sustainability',
     'about_integrity' => 'Integrity',
+    'about_cert_badge' => 'Standards of Excellence',
+    'about_cert_title' => 'Industrial Certifications',
+    'about_cert_subtitle' => 'We operate under stringent international standards, ensuring quality, safety, and environmental responsibility across all operations.',
+    'about_cert_iso_badge' => 'ISO 9001:2015',
+    'about_cert_iso_title' => 'Quality Management Systems',
+    'about_cert_iso_desc' => 'Certified for demonstrating our ability to consistently provide molded pulp packaging products that meet customer and applicable statutory and regulatory requirements.',
 
     //Product
     
@@ -93,12 +101,12 @@ return  [
     'export_hero_button' => 'Worldwide Shipping',
     'export_shipping_title' => 'Flexible Shipping Methods',
     'export_shipping_subtitle' => 'We offer versatile shipping solutions tailored to your volume requirements, ensuring cost-effectiveness and product safety.',
+    'export_cta_title' => 'Ready to Ship?',
     'export_estimate_lead_times' => 'Estimated Lead Times',
     'export_region' => 'Region',
     'export_ports' => 'Ports',
     'export_transit_time' => 'Transit Time (Days)',
-    'export_notes' => 'Transit times are estimates port-to-port and subject to vessel schedules and customs clearance.
-',
+    'export_notes' => 'Transit times are estimates port-to-port and subject to vessel schedules and customs clearance.',
     'export_cta_button_2' => 'Contact Sales',
 
     //Sustainability
@@ -133,7 +141,18 @@ return  [
     'footer_pricacy_policy' => 'Privacy Policy',
     'footer_social_media' => 'Follow Us',
 
-    'footer_title' => 'A company specializing in environmentally friendly paper packaging. Committed to zero-waste production and maintaining the highest quality in industrial egg tray manufacturing.'
+    'footer_title' => 'A company specializing in environmentally friendly paper packaging. Committed to zero-waste production and maintaining the highest quality in industrial egg tray manufacturing.',
+
+    'privacy_modal_title' => 'Privacy Policy',
+    'privacy_modal_updated' => 'Effective Date: 2026',
+    'privacy_modal_intro' => 'PT Cendana Putera Lestari respects your privacy and is committed to protecting the business and contact information you share through our website.',
+    'privacy_modal_collect_title' => 'Information We Collect',
+    'privacy_modal_collect_desc' => 'When you submit an inquiry or quotation request, we collect your name, company name, country, email address, phone number, and message strictly to respond to your business inquiry.',
+    'privacy_modal_use_title' => 'How We Use Your Information',
+    'privacy_modal_use_desc' => 'Your information is used solely by our sales and export team to prepare quotations, product specifications, and logistics arrangements. We never sell or rent your contact details to third parties.',
+    'privacy_modal_contact_title' => 'Data Inquiries',
+    'privacy_modal_contact_desc' => 'If you wish to update or remove your inquiry data, please contact us at sales@eggtraycpl.com.',
+    'close' => 'Close'
 
 ]    
 

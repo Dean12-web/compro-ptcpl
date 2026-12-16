@@ -10,6 +10,8 @@ return  [
     'contact' => 'Kontak',
     'testimonials' => 'Testimoni',
     'testimony_cta' => 'Kerjasama Dengan Kami',
+    'testimony_empty' => 'Kami sedang menghimpun kisah dari para mitra kami. Silakan kunjungi kembali segera.',
+    'testimony_partners_title' => 'Dipercaya oleh Mitra Domestik & Global',
 
     'all_materials' => 'Semua Material',
     'all_capacity' => 'Semua Kapasitas',
@@ -66,6 +68,12 @@ return  [
     'about_quality' => 'Kualitas Tanpa Kompromi',
     'about_sustainability' => 'Keberlanjutan',
     'about_integrity' => 'Integritas',
+    'about_cert_badge' => 'Standar Keunggulan',
+    'about_cert_title' => 'Sertifikasi Industri',
+    'about_cert_subtitle' => 'Kami beroperasi berdasarkan standar internasional yang ketat untuk menjamin kualitas, keamanan, dan tanggung jawab lingkungan di seluruh proses produksi.',
+    'about_cert_iso_badge' => 'ISO 9001:2015',
+    'about_cert_iso_title' => 'Sistem Manajemen Mutu',
+    'about_cert_iso_desc' => 'Tersertifikasi atas komitmen kami dalam menyediakan produk kemasan pulp cetak secara konsisten sesuai kebutuhan pelanggan serta persyaratan hukum dan regulasi yang berlaku.',
 
     //Product
 
@@ -129,5 +137,16 @@ return  [
     'footer_complience' => 'Kepatuhan',
     'footer_sustainability' => 'Keberlanjutan',
     'footer_pricacy_policy' => 'Kebijakan Privasi',
-    'footer_title' => 'Perusahaan yang bergerak di bidang kemasan kertas ramah lingkungan. Berkomitmen pada produksi tanpa limbah dan menjaga kualitas terbaik dalam pembuatan egg tray industri.'
+    'footer_title' => 'Perusahaan yang bergerak di bidang kemasan kertas ramah lingkungan. Berkomitmen pada produksi tanpa limbah dan menjaga kualitas terbaik dalam pembuatan egg tray industri.',
+
+    'privacy_modal_title' => 'Kebijakan Privasi',
+    'privacy_modal_updated' => 'Berlaku Efektif: 2026',
+    'privacy_modal_intro' => 'PT Cendana Putera Lestari menghormati privasi Anda dan berkomitmen menjaga kerahasiaan data bisnis serta kontak yang Anda kirimkan melalui situs web kami.',
+    'privacy_modal_collect_title' => 'Informasi yang Kami Kumpulkan',
+    'privacy_modal_collect_desc' => 'Saat Anda mengirimkan permintaan penawaran atau pertanyaan bisnis, kami mengumpulkan nama lengkap, nama perusahaan, negara, alamat email, nomor telepon, dan pesan Anda semata-mata untuk menindaklanjuti kebutuhan bisnis Anda.',
+    'privacy_modal_use_title' => 'Penggunaan Informasi',
+    'privacy_modal_use_desc' => 'Informasi Anda hanya digunakan oleh tim penjualan dan ekspor kami untuk menyiapkan penawaran harga, spesifikasi produk, serta estimasi pengiriman. Kami tidak pernah menjual atau menyewakan data kontak Anda kepada pihak ketiga.',
+    'privacy_modal_contact_title' => 'Permintaan Terkait Data',
+    'privacy_modal_contact_desc' => 'Jika Anda ingin memperbarui atau menghapus data permintaan Anda, silakan hubungi kami melalui email di sales@eggtraycpl.com.',
+    'close' => 'Tutup'
 ];

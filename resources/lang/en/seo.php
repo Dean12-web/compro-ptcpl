@@ -20,38 +20,38 @@ return [
 
     'production' => [
         'title' => 'Production Process | Cendana Paper Egg Tray Manufacturing',
-        'description' => 'Discover Cendana Paper Egg Tray advanced egg tray production process, ensuring consistent quality and enviromentally responsible manufacturing.',
-        'keywords' => 'egg tray production process, pupl molding process, sustainable manufacturing indonesia'
+        'description' => 'Discover Cendana Paper Egg Tray advanced egg tray production process, ensuring consistent quality and environmentally responsible manufacturing.',
+        'keywords' => 'egg tray production process, pulp molding process, sustainable manufacturing indonesia'
     ],
 
     'exports' => [
         'title' => 'Export Market | Cendana Paper Egg Tray Global Supplier',
         'description' => 'Cendana Paper Egg Tray exports premium egg trays worldwide, serving international markets with reliable logistics and quality assurance',
-        'keywords' => 'egg tray exporter indonesia, global egg tray supplier, pupl packaging export'
+        'keywords' => 'egg tray exporter indonesia, global egg tray supplier, pulp packaging export'
     ],
 
     'sustainability' => [
-        'title' => 'Sustainablity Commitment | Cendana Paper Egg Tray',
+        'title' => 'Sustainability Commitment | Cendana Paper Egg Tray',
         'description' => 'Cendana Paper Egg Tray is committed to sustainable and eco-friendly production practices, reducing environmental impact through recycled pulp materials',
-        'keywords' => 'sustainable egg tray, eco friendly packaging indonesia, recyled pulp packaging'
+        'keywords' => 'sustainable egg tray, eco friendly packaging indonesia, recycled pulp packaging'
     ],
 
     'gallery' => [
-        'title' => 'Gallery | Cendana Paper Egg Tray Egg Tray Manufacturing',
-        'description' => 'View our manufacturing facilites, production activities, and finished egg tray products at Cendana Paper Egg Tray.',
+        'title' => 'Gallery | Cendana Paper Egg Tray Manufacturing',
+        'description' => 'View our manufacturing facilities, production activities, and finished egg tray products at Cendana Paper Egg Tray.',
         'keywords' => 'egg tray factory indonesia, pulp packaging factory photos'
     ],
 
     'contact' => [
         'title' => 'Contact Cendana Paper Egg Tray | Egg Tray Export Inquiry',
-        'description' => 'Contact Cendana Paper Egg Tray for export inquiries, product specifications, pricing, and partnership oppurtunities',
+        'description' => 'Contact Cendana Paper Egg Tray for export inquiries, product specifications, pricing, and partnership opportunities',
         'keywords' => 'contact egg tray supplier indonesia, egg tray export inquiry'
     ],
 
     'testimonials' => [
-        'title' => 'Testimony Cendana Paper Egg Tray | Egg Tray Export Inquiry',
-        'description' => 'Testimony Cendana Paper Egg Tray for export inquiries, product specifications, pricing, and partnership oppurtunities',
-        'keywords' => 'contact egg tray supplier indonesia, egg tray export inquiry'
+        'title' => 'Testimonials | Cendana Paper Egg Tray',
+        'description' => 'Read testimonials from global partners and clients of Cendana Paper Egg Tray for export inquiries, product specifications, and partnership opportunities.',
+        'keywords' => 'egg tray supplier testimonials, indonesia egg tray exporter reviews'
     ]
 
 ]

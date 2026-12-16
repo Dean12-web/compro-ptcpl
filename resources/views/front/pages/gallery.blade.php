@@ -213,8 +213,6 @@
                         {{ $gallery_qc->items->where('field_key', 'quality_2_description')->first()->field_value ?? '' }}
                     </p>
                 </div>
-                    </p>
-                </div>
             </div>
         </section>
     </div>

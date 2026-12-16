@@ -97,12 +97,9 @@
             </section>
             <section class="max-w-[1400px] mx-auto px-6 md:px-12 py-16 mb-16">
                 <div class="text-center mb-16">
-                    <span class="text-brand-green text-sm font-bold tracking-widest uppercase block mb-4">Standards of
-                        Excellence</span>
-                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight">Industrial Certifications</h2>
-                    <p class="mt-4 text-gray-600 max-w-2xl mx-auto">We operate under stringent international standards,
-                        ensuring
-                        quality, safety, and environmental responsibility across all operations.</p>
+                    <span class="text-brand-green text-sm font-bold tracking-widest uppercase block mb-4">{{ __('general.about_cert_badge') }}</span>
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight">{{ __('general.about_cert_title') }}</h2>
+                    <p class="mt-4 text-gray-600 max-w-2xl mx-auto">{{ __('general.about_cert_subtitle') }}</p>
                 </div>
                 <div class="max-w-4xl mx-auto">
                     <!-- ISO 9001 -->
@@ -115,13 +112,10 @@
                         <div class="text-center md:text-left">
                             <div
                                 class="inline-block px-3 py-1 bg-gray-100 text-gray-800 text-xs font-semibold rounded-full mb-2">
-                                ISO 9001:2015
+                                {{ __('general.about_cert_iso_badge') }}
                             </div>
-                            <h3 class="text-xl font-bold text-gray-900 mb-2">Quality Management Systems</h3>
-                            <p class="text-gray-600 text-sm leading-relaxed">Certified for demonstrating our ability to
-                                consistently
-                                provide products and services that meet customer and applicable statutory and regulatory
-                                requirements.</p>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">{{ __('general.about_cert_iso_title') }}</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">{{ __('general.about_cert_iso_desc') }}</p>
                         </div>
                     </div>
                 </div>

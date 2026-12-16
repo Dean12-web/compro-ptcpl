@@ -41,7 +41,7 @@
         @if ($testimonials->isEmpty())
             <div
                 class="px-6 py-10 rounded-2xl border border-on-surface-variant/30 flex items-center justify-center text-on-surface-variant">
-                <p>We are still gathering stories from our partners. Check back soon.</p>
+                <p>{{ __('general.testimony_empty') }}</p>
             </div>
         @else
             @php
@@ -115,7 +115,7 @@
     </section>
     <section class="px-8 md:px-16 lg:px-24 py-20 bg-surface">
       <div class="mb-12 text-center">
-        <h3 class="text-xs font-bold tracking-[0.2em] uppercase text-outline mb-8">Trusted by Global Partners</h3>
+        <h3 class="text-xs font-bold tracking-[0.2em] uppercase text-outline mb-8">{{ __('general.testimony_partners_title') }}</h3>
         <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-12 items-center mb-5">
           <div class="flex justify-center">
             <img src="{{ asset('images/logo_Indomaret.png') }}">

@@ -28,7 +28,7 @@ class AboutContentBlockSeeder extends Seeder
 
             $this->createItems($hero->id, [
                 ['badge', 'Badge', 'text', $locale === 'id' ? 'Sejak 1995' : 'Since 1995'],
-                ['title', 'Title', 'text', $locale === 'id' ? 'Membangun masa depan manufaktur industri' : 'Building the Future of Industrial Manufacturing'],
+                ['title', 'Title', 'text', $locale === 'id' ? 'Membangun Masa Depan Kemasan Pulp Ramah Lingkungan' : 'Building the Future of Sustainable Egg Packaging'],
                 ['hero_image', 'Hero Image', 'image'],
             ]);
 
@@ -49,11 +49,11 @@ class AboutContentBlockSeeder extends Seeder
             ]);
 
             $this->createItems($profile->id, [
-                ['title', 'Title', 'text', $locale === 'id' ? 'Komitmen berkelanjutan pada inovasi dan keunggulan' : 'A Legacy of Innovation and Excellence.'],
-                ['description_1', 'Description Paragraph 1', 'textarea', $locale === 'id' ? 'PT CPL berperan di lini terdepan industri manufaktur dengan menyediakan solusi terintegrasi untuk mendukung rantai pasok global. Dalam hampir tiga dekade, kami berkembang dari produsen lokal menjadi mitra industri yang menyeluruh.' : 'PT CPL stands at the forefront of the industrial manufacturing sector, providing integrated solutions that power global supply chains. For nearly three decades, we have evolved from a local parts manufacturer into a comprehensive industrial partner.'],
-                ['description_2', 'Description Paragraph 2', 'textarea', $locale === 'id' ? 'Komitmen kami terhadap presisi engineering dan praktik berkelanjutan menjadikan kami mitra terpercaya bagi perusahaan Fortune 500 di sektor aerospace, otomotif, dan energi terbarukan.' : 'Our commitment to precision engineering and sustainable practices has made us a trusted name for Fortune 500 companies across aerospace, automotive, and renewable energy sectors.'],
-                ['mission_description', 'Mission Description', 'textarea', $locale === 'id' ? 'Menghasilkan komponen industri presisi dengan pendekatan inovatif yang tetap ramah lingkungan.' : 'To deliver precision-engineered industrial components while minimizing environmental impact through innovative manufacturing.'],
-                ['vision_description', 'Vision Description', 'textarea', $locale === 'id' ? 'Menjadi pilihan utama di tingkat global untuk solusi industri berkelanjutan dan tantangan engineering yang kompleks.' : 'To be the global benchmark for sustainable industrial excellence and the first choice for complex engineering challenges.']
+                ['title', 'Title', 'text', $locale === 'id' ? 'Komitmen Berkelanjutan pada Inovasi dan Keunggulan' : 'A Legacy of Innovation and Excellence.'],
+                ['description_1', 'Description Paragraph 1', 'textarea', $locale === 'id' ? 'Berdiri sejak 1995, PT Cendana Putera Lestari (PT CPL) berperan di garis depan industri kemasan pulp cetak ramah lingkungan di Indonesia. Selama tiga dekade, kami berkembang dari produsen regional di Sumatera Utara menjadi mitra industri terpercaya bagi rantai pasok peternakan domestik maupun ekspor.' : 'Founded in 1995, PT Cendana Putera Lestari (PT CPL) stands at the forefront of eco-friendly molded pulp packaging in Indonesia. For three decades, we have evolved from a regional producer in North Sumatra into a trusted industrial partner supplying domestic and international poultry supply chains.'],
+                ['description_2', 'Description Paragraph 2', 'textarea', $locale === 'id' ? 'Dengan memadukan teknologi pencetakan presisi, 100% bahan pulp kertas daur ulang, serta sistem pengeringan biomassa hemat energi, kami menghadirkan egg tray yang kokoh, memiliki sirkulasi udara optimal, dan ramah lingkungan.' : 'By combining precision molding technology, 100% recycled paper pulp, and energy-efficient biomass drying systems, we deliver durable, breathable egg trays that protect agricultural harvests while reducing environmental impact.'],
+                ['mission_description', 'Mission Description', 'textarea', $locale === 'id' ? 'Menghasilkan kemasan egg tray kertas daur ulang berpresisi tinggi dengan dampak lingkungan minimal melalui proses manufaktur yang inovatif dan efisien.' : 'To deliver precision-engineered, 100% recycled paper egg trays while minimizing environmental impact through innovative and energy-efficient manufacturing.'],
+                ['vision_description', 'Vision Description', 'textarea', $locale === 'id' ? 'Menjadi tolok ukur global dalam industri kemasan pulp berkelanjutan serta mitra paling terpercaya bagi rantai pasok unggas internasional.' : 'To be the global benchmark for sustainable molded pulp packaging and the most trusted partner for poultry logistics worldwide.']
             ]);
 
 
@@ -71,14 +71,14 @@ class AboutContentBlockSeeder extends Seeder
 
             $coreValues = [
                 'en' => [
-                    'Integrity in Every Process',
-                    'Commitment to Innovation',
-                    'Sustainable Manufacturing'
+                    'We adhere to the highest international standards, ensuring every product meets our "Zero Defect" quality policy.',
+                    'Implementing circular economy principles and renewable biomass energy across all our production facilities.',
+                    'Operating with absolute transparency and ethical standards in all business relationships and operations.'
                 ],
                 'id' => [
-                    'Integritas dalam setiap proses',
-                    'Komitmen terhadap inovasi',
-                    'Manufaktur berkelanjutan'
+                    'Kami menerapkan standar internasional tertinggi dan memastikan setiap produk memenuhi kebijakan mutu tanpa cacat.',
+                    'Mengimplementasikan prinsip ekonomi sirkular dan pemanfaatan energi biomassa terbarukan di seluruh fasilitas produksi.',
+                    'Menjalankan seluruh proses bisnis dan kemitraan dengan transparansi penuh serta etika profesional yang tinggi.'
                 ]
             ];
 
