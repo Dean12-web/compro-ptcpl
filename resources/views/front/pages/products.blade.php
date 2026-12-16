@@ -43,10 +43,10 @@
                 </div>
                 <div class="flex items-center gap-3">
                     <select x-model="filters.sort" @change="fetchProducts()" class="h-10 border px-4 rounded-lg">
-                            <option value="newest">{{ __('general.newest') }}</option>
-                            <option value="oldest">{{ __('general.oldest') }}</option>
                             <option value="name_asc">{{ __('general.name_asc') }}</option>
                             <option value="name_desc">{{ __('general.name_desc') }}</option>
+                            <option value="newest">{{ __('general.newest') }}</option>
+                            <option value="oldest">{{ __('general.oldest') }}</option>
                         </select>
                 </div>
             </div>
@@ -74,7 +74,7 @@
             filters: {
                 material: '',
                 capacity: '',
-                sort: 'newest',
+                sort: 'name_asc',
                 page: 1
             },
 

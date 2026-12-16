@@ -18,7 +18,8 @@ class ProductController extends Controller
                 $query->where('material', $request->material);
             })
             ->where('is_active', true)
-            ->latest()
+            ->orderBy('name', 'asc')
+            ->orderBy('id')
             ->paginate(9)
             ->withQueryString();
 
@@ -76,12 +77,12 @@ class ProductController extends Controller
 
             ->when($request->sort, function ($q) use ($request) {
                 match ($request->sort) {
-                    'oldest' => $q->oldest(),
-                    'name_asc' => $q->orderBy('name', 'asc'),
-                    'name_desc' => $q->orderBy('name', 'desc'),
-                    default => $q->latest(),
+                    'newest' => $q->latest()->orderByDesc('id'),
+                    'oldest' => $q->oldest()->orderBy('id'),
+                    'name_desc' => $q->orderBy('name', 'desc')->orderBy('id'),
+                    default => $q->orderBy('name', 'asc')->orderBy('id'),
                 };
-            }, fn($q) => $q->latest())
+            }, fn($q) => $q->orderBy('name', 'asc')->orderBy('id'))
 
             ->where('is_active', true)
             ->paginate();

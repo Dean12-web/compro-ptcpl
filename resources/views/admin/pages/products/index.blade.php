@@ -162,8 +162,8 @@
             status: '',
             material: '',
 
-            sort: 'created_at',
-            direction: 'desc',
+            sort: 'name',
+            direction: 'asc',
             page: 1,
 
             init() {

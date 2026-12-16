@@ -31,10 +31,19 @@ class ProductApiController extends Controller
             $query->where('material', $request->material);
         }
 
-        $sort = $request->get('sort', 'created_at');
-        $direction = $request->get('direction', 'desc');
+        $sortMap = [
+            'name' => 'name',
+            'weight' => 'weight',
+            'material' => 'material',
+            'capacity' => 'capacity',
+            'status' => 'is_active',
+            'created_at' => 'created_at',
+        ];
+        $requestedSort = $request->get('sort', 'name');
+        $sort = $sortMap[$requestedSort] ?? 'name';
+        $direction = $request->get('direction', 'asc') === 'desc' ? 'desc' : 'asc';
 
-        $query->orderBy($sort, $direction);
+        $query->orderBy($sort, $direction)->orderBy('id');
 
         $products = $query->paginate(10);
 
