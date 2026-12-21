@@ -1,5 +1,5 @@
 <?php
-return  [
+return [
     'home' => 'Home',
     'about' => 'About Us',
     'products' => 'Products',
@@ -20,6 +20,8 @@ return  [
     'name_asc' => 'Name A-Z',
     'name_desc' => 'Name Z-A',
 
+    'contact_rate_limited' => 'Too many inquiries submitted in a short time. Please wait a few minutes before trying again.',
+
     'placeholder_company' => 'Your Company...',
 
     'paper-pulp' => 'Paper Pulp',
@@ -32,7 +34,7 @@ return  [
     //Product Detail
     'technical_specifications' => 'Technical Specifications',
     'dimensions' => 'Dimensions (Height, Length, Width)',
-    'capacity'  => 'Capacity',
+    'capacity' => 'Capacity',
     'unit_weight' => 'Egg size',
     'material_type' => 'Material Type',
 
@@ -50,7 +52,7 @@ return  [
 
     'home_request_title' => 'Request Quotation',
     'home_request_button' => 'Send Request',
-    
+
     //Contact Hero
     'contact_hero_title' => 'Contact Our Team',
     'contact_hero_subtitle' => "We're here to help your business grow with expert solutions.",
@@ -61,7 +63,7 @@ return  [
     'contact_headquarters' => 'Our Headquarters',
     'contact_email_us' => 'Email Us',
     'contact_phone_us' => 'Call Us',
-    
+
     //About Us
     'about_company_profile' => 'Company Profile',
     'about_core_values' => 'Our Core Values',
@@ -79,7 +81,7 @@ return  [
     'about_cert_iso_desc' => 'Certified for demonstrating our ability to consistently provide molded pulp packaging products that meet customer and applicable statutory and regulatory requirements.',
 
     //Product
-    
+
 
     //Production
     'production_work_flow' => 'Our Workflow',
@@ -154,6 +156,6 @@ return  [
     'privacy_modal_contact_desc' => 'If you wish to update or remove your inquiry data, please contact us at sales@eggtraycpl.com.',
     'close' => 'Close'
 
-]    
+]
 
-?>
+    ?>

@@ -24,11 +24,11 @@
                     <div class="flex flex-wrap gap-4">
                         <a href="#quotation"
                             class="flex min-w-[180px] cursor-pointer items-center justify-center rounded-lg h-14 px-8 bg-primary text-white text-base font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all">
-                            {{__('general.home_quote_button')}}
+                            {{ __('general.home_quote_button') }}
                         </a>
                         <a href="{{ route('products', app()->getLocale()) }}"
                             class="flex min-w-[180px] cursor-pointer items-center justify-center rounded-lg h-14 px-8 bg-white border-2 border-slate-200 text-slate-900 text-base font-bold hover:bg-slate-50 transition-all">
-                            {{__('general.home_products_button')}}
+                            {{ __('general.home_products_button') }}
                         </a>
                     </div>
                 </div>
@@ -41,7 +41,7 @@
                             class="relative bg-slate-200 aspect-[4/3] rounded-xl overflow-hidden shadow-2xl border-8 border-white">
                             <div class="w-full h-full bg-cover bg-center"
                                 data-alt="Close up of stacked recycled paper egg trays"
-                                style="background-image: url({{ $home_hero->items->where('field_key','hero_image')->first()->field_value ? asset('storage/'. $home_hero->items->where('field_key','hero_image')->first()->field_value) : asset('images/eggtray.png') }})">
+                                style="background-image: url({{ $home_hero->items->where('field_key', 'hero_image')->first()->field_value ? asset('storage/' . $home_hero->items->where('field_key', 'hero_image')->first()->field_value) : asset('images/eggtray.png') }})">
                             </div>
                         </div>
                     </div>
@@ -155,15 +155,16 @@
                 </div>
                 <div class="bg-white rounded-2xl p-8 md:p-10 shadow-2xl" id="quotation">
                     <h3 class="text-slate-900 text-2xl font-bold mb-6">{{ __('general.home_request_title') }}</h3>
-                    @if(session('success'))
-                        <div class="mb-6 rounded-xl border border-emerald-300 bg-emerald-50/80 p-4 text-sm text-emerald-900">
+                    @if (session('success'))
+                        <div
+                            class="mb-6 rounded-xl border border-emerald-300 bg-emerald-50/80 p-4 text-sm text-emerald-900">
                             {{ session('success') }}
                         </div>
                     @endif
-                    @if($errors->any())
+                    @if ($errors->any())
                         <div class="mb-6 rounded-xl border border-red-200 bg-red-50/80 p-4 text-sm text-red-900">
                             <ul class="list-disc space-y-1 pl-5">
-                                @foreach($errors->all() as $error)
+                                @foreach ($errors->all() as $error)
                                     <li>{{ $error }}</li>
                                 @endforeach
                             </ul>
@@ -188,7 +189,7 @@
                                     class="text-slate-500 text-xs font-bold uppercase tracking-widest">{{ __('general.company_name') }}</label>
                                 <input name="company" value="{{ old('company') }}"
                                     class="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary text-slate-900"
-                                    placeholder="{{__('general.placeholder_company')}}" type="text" />
+                                    placeholder="{{ __('general.placeholder_company') }}" type="text" />
                                 @error('company')
                                     <span class="text-xs text-red-600">{{ $message }}</span>
                                 @enderror
@@ -198,9 +199,7 @@
                             <div class="flex flex-col gap-1">
                                 <label
                                     class="text-slate-500 text-xs font-bold uppercase tracking-widest">{{ __('general.country') }}</label>
-                                <input
-                                    name="country"
-                                    value="{{ old('country') }}"
+                                <input name="country" value="{{ old('country') }}"
                                     class="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary text-slate-900"
                                     placeholder="Indonesia" type="text" />
                                 @error('country')
@@ -212,24 +211,20 @@
                             <div class="flex flex-col gap-1">
                                 <label
                                     class="text-slate-500 text-xs font-bold uppercase tracking-widest">{{ __('general.email_address') }}</label>
-                                <input
-                                    name="email"
-                                    value="{{ old('email') }}"
+                                <input name="email" value="{{ old('email') }}"
                                     class="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary text-slate-900"
                                     placeholder="john@company.com" type="email" />
-                                    @error('email')
-                                        <span class="text-xs text-red-600">
-                                            {{ $message }}
-                                        </span>
-                                    @enderror
+                                @error('email')
+                                    <span class="text-xs text-red-600">
+                                        {{ $message }}
+                                    </span>
+                                @enderror
                             </div>
                         </div>
                         <div class="flex flex-col gap-1">
                             <label
-                                class="text-slate-500 text-xs font-bold uppercase tracking-widest">{{__('general.phone_number')}}</label>
-                            <input
-                                name="phone"
-                                value="{{ old('phone') }}"
+                                class="text-slate-500 text-xs font-bold uppercase tracking-widest">{{ __('general.phone_number') }}</label>
+                            <input name="phone" value="{{ old('phone') }}"
                                 class="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary text-slate-900"
                                 placeholder="+62 812 3456 7890" type="tel">
                             @error('phone')
@@ -240,9 +235,8 @@
                         </div>
                         <div class="flex flex-col gap-1">
                             <label
-                                class="text-slate-500 text-xs font-bold uppercase tracking-widest">{{__('general.inquiry_message')}}</label>
-                            <textarea
-                                name="message"
+                                class="text-slate-500 text-xs font-bold uppercase tracking-widest">{{ __('general.inquiry_message') }}</label>
+                            <textarea name="message"
                                 class="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary text-slate-900"
                                 placeholder="{{ __('general.placeholder_message') }}" rows="4">{{ old('message') }}</textarea>
                             @error('message')
@@ -251,6 +245,7 @@
                                 </span>
                             @enderror
                         </div>
+                        @include('front.components.inquiry_guard_fields', ['guardId' => 'home'])
                         <button
                             class="w-full rounded-lg bg-accent text-white h-14 font-black text-lg shadow-lg hover:bg-accent/90 transition-all uppercase tracking-widest"
                             type="submit">

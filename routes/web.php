@@ -28,19 +28,21 @@ Route::get('/test-email', function () {
 
 Route::redirect('/', '/en');
 
-Route::group(['prefix' => '{locale}',   'where' => ['locale' => 'en|id'], 'middleware' => 'setLocale'], function () {
+Route::group(['prefix' => '{locale}', 'where' => ['locale' => 'en|id'], 'middleware' => 'setLocale'], function () {
     Route::get('/', [HomeController::class, 'index'])->name('home');
     Route::get('/about', [PageController::class, 'about'])->name('about');
     Route::get('/products', [ProductController::class, 'index'])->name('products');
     Route::get('/product-detail/{slug}', [ProductController::class, 'show'])->name('product-detail');
     Route::get('/products/data', [ProductController::class, 'data'])->name('products.data');
     Route::get('/contact', [ContactController::class, 'index'])->name('contact');
-    Route::post('/contact', [ContactController::class, 'store'])->name('contact.store');
+    Route::post('/contact', [ContactController::class, 'store'])
+        ->middleware('throttle:contact-inquiry')
+        ->name('contact.store');
     Route::get('/exports', [PageController::class, 'exports'])->name('exports');
     Route::get('/production', [PageController::class, 'production'])->name('production');
     Route::get('/sustainability', [PageController::class, 'sustainability'])->name('sustainability');
     Route::get('/gallery', [PageController::class, 'gallery'])->name('gallery');
-    Route::get('/testimonials', [TestimonyController::class,'index'])->name('testimonials');
+    Route::get('/testimonials', [TestimonyController::class, 'index'])->name('testimonials');
 });
 
 Route::prefix('cpl-admin')->middleware(['auth', 'verified'])->group(function () {
@@ -50,11 +52,14 @@ Route::prefix('cpl-admin')->middleware(['auth', 'verified'])->group(function () 
     Route::get('/dashboard-stats', [DashboardController::class, 'stats']);
     Route::get('/dashboard-inquiry-view', [DashboardController::class, 'inquiry_view']);
 
-    Route::resource('/inquiries', InquiryController::class);
+    Route::resource('/inquiries', InquiryController::class)->only(['index', 'show']);
     Route::patch('/inquiries/{inquiry}/mark-read', [InquiryController::class, 'markRead'])->name('cpl.inquiries.mark-read');
+    Route::patch('/inquiries/{inquiry}/mark-spam', [InquiryController::class, 'markSpam'])->name('cpl.inquiries.mark-spam');
+    Route::patch('/inquiries/{inquiry}/restore', [InquiryController::class, 'restore'])->name('cpl.inquiries.restore');
     Route::get('/inquiry-stats', [InquiryController::class, 'stats']);
     Route::get('/inquiries-data', [InquiryController::class, 'view'])->name('cpl.inquiries-data');
     Route::get('/inquiry-view', [InquiryController::class, 'index'])->name('cpl.inquiry-view');
+    Route::get('/inquiry-spam', [InquiryController::class, 'spam'])->name('cpl.inquiry-spam');
 
     Route::get('/setting', [SettingController::class, 'index'])->name('cpl.setting');
     Route::patch('/setting/general', [SettingController::class, 'updateGeneral'])->name('cpl.setting.update.general');

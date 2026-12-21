@@ -37,6 +37,7 @@
         </main>
         @include('front.layouts.footer')
     </div>
+    @stack('scripts')
 </body>
 
 </html>

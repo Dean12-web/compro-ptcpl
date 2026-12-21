@@ -1,5 +1,5 @@
 <?php
-return  [
+return [
     'home' => 'Beranda',
     'about' => 'Tentang Kami',
     'products' => 'Produk',
@@ -12,6 +12,9 @@ return  [
     'testimony_cta' => 'Kerjasama Dengan Kami',
     'testimony_empty' => 'Kami sedang menghimpun kisah dari para mitra kami. Silakan kunjungi kembali segera.',
     'testimony_partners_title' => 'Dipercaya oleh Mitra Domestik & Global',
+
+
+    'contact_rate_limited' => 'Terlalu banyak pengiriman pesan dalam waktu singkat. Silakan tunggu beberapa menit sebelum mencoba lagi.',
 
     'all_materials' => 'Semua Material',
     'all_capacity' => 'Semua Kapasitas',
@@ -30,7 +33,7 @@ return  [
     'view_details' => 'Lihat Detail',
     'technical_specifications' => 'Spesifikasi Teknis',
     'dimensions' => 'Dimensi (Tinggi, Panjang, Lebar)',
-    'capacity'  => 'Kapasitas',
+    'capacity' => 'Kapasitas',
     'unit_weight' => 'Ukuran telur',
     'material_type' => 'Tipe Material',
 
